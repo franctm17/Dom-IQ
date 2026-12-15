@@ -1,8 +1,5 @@
-## Dom-IQ v1.3.145
+## Dom-IQ v1.3.146
 
-- 🤖 Android: trovata la causa per cui la parola di attivazione non attivava nulla, dentro l'app HA il riconoscimento del browser è sordo e non viene più usato
-- 🔤 Cambiare la parola di attivazione non sabota più il motore vocale
-- 💬 Se nessun motore può ascoltare, la card te lo dice e ti indica i due rimedi
-- 🖥️ PC: una stanza silenziosa non spegne più la wake word da sola
+- 🤖 Android: la parola di attivazione riparte, un controllo che avevo aggiunto ieri la spegneva su plance perfettamente funzionanti
 
 _Dom-IQ BETA_
