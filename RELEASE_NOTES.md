@@ -1,6 +1,8 @@
-## Dom-IQ v1.3.143
+## Dom-IQ v1.3.144
 
-- 🩺 Nuovo comando "controllo": l'assistente esamina il tuo impianto e ti dice cosa non funziona, con il rimedio
-- 🔍 Trova le entità rinominate o scomparse, e i dispositivi doppioni di cui uno è morto
+- 🎤 Fix grave: dopo la parola di attivazione il comando non arrivava mai (il microfono si chiudeva nello stesso istante)
+- 🗣️ La voce del telefono non resta più esclusa per sempre dopo un singolo avvio lento
+- 🔇 Interrompere l'assistente ora ferma davvero anche la voce ElevenLabs
+- 🧹 Rimosso codice morto del sottosistema voce
 
 _Dom-IQ BETA_
